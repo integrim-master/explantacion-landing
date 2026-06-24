@@ -101,7 +101,7 @@ export function BeforeAfterSlider({
         onMouseDown={onMouseDown}
         onTouchStart={onTouchStart}
       >
-        <div className="absolute z-10 left-2 ">
+        <div className="absolute hidden md:block lg:block xl:block z-10 left-2 ">
           <Button
             variant="ghost"
             onClick={() => onChangeExpand({ before, after, label })}
@@ -111,17 +111,15 @@ export function BeforeAfterSlider({
             <ExpandIcon className="text-brand " />
           </Button>
         </div>
-        {/* ── ANTES — fondo base, siempre visible ── */}
+
         <div className="absolute inset-0">
           <Image
-            src={before}
-            alt={`Antes ${label}`}
+            src={after}
+            alt={`Después ${label}`}
             fill
             className="pointer-events-none object-cover object-top"
-            sizes="(max-width: 640px) 88vw, (max-width: 1024px) 50vw, 30vw"
+            sizes="(max-width: 640px) 88vw, (max-width: 1024px) 50vw, 100vw"
             draggable={false}
-            // forzar que no haya transparencia en el fondo
-            style={{ background: "black" }}
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
         </div>
@@ -140,14 +138,16 @@ export function BeforeAfterSlider({
           {/* fondo negro sólido detrás de la imagen "después"
             para que cuando el clip se mueva no haya transparencia */}
           <div className="absolute inset-0 bg-black" />
-          <Image
-            src={after}
-            alt={`Después ${label}`}
+           <Image
+            src={before}
+            alt={`Antes ${label}`}
             fill
             className="pointer-events-none object-cover object-top"
-            sizes="(max-width: 640px) 88vw, (max-width: 1024px) 50vw, 30vw"
+            sizes="(max-width: 640px) 88vw, (max-width: 1024px) 50vw, 100vw"
             draggable={false}
+        
           />
+         
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
           <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-brand/40" />
         </div>

@@ -163,7 +163,6 @@ export function TecnicaSection({ tecnica }: { tecnica: Technique }) {
   const sectionRef = useRef<HTMLDivElement>(null);
   const modalState = useOverlayState();
   const [dataExpand, setDataExpand] = useState<any>(null);
-
   useGSAP(
     () => {
       const section = sectionRef.current;

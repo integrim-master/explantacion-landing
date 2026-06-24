@@ -47,10 +47,22 @@ export const TECHNIQUES = [
         label: "Caso 02",
       },
       {
+        id: "bralan_3",
+        before: "/BRALAN/bralan_3_a.png",
+        after: "/BRALAN/bralan_3_d.png",
+        label: "Caso 03",
+      },
+      {
         id: "bralan_4",
         before: "/BRALAN/bralan_4_a.png",
         after: "/BRALAN/bralan_4_d.png",
-        label: "Caso 03",
+        label: "Caso 04",
+      },
+       {
+        id: "bralan_5",
+        before: "/BRALAN/bralan_5_a.png",
+        after: "/BRALAN/bralan_5_d.png",
+        label: "Caso 05",
       },
     ],
     video:
@@ -88,7 +100,7 @@ export const TECHNIQUES = [
         label: "Caso 03",
       },
     ],
-    video: "https://vz-6892fa66-dcd.b-cdn.net/81541d9e-74ef-42e0-be44-74a98e7e6071/playlist.m3u8",
+    video: "https://vz-6892fa66-dcd.b-cdn.net/57800160-d02c-4c5c-aaef-ac5b4fa850fc/playlist.m3u8",
      poster:"https://vz-6892fa66-dcd.b-cdn.net/57800160-d02c-4c5c-aaef-ac5b4fa850fc/thumbnail.jpg"
   },
   {

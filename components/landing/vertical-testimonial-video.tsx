@@ -84,7 +84,7 @@ export function VerticalTestimonialVideo({
           className="absolute inset-0 h-full w-full object-cover z-10"
         />
 
-        {/* MINIATURA OPTIMIZADA (Se oculta cuando el video da Play) */}
+
         {!playing && (
           <div className="absolute inset-0 h-full w-full z-20">
             <Image
